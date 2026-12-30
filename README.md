@@ -1,6 +1,6 @@
 # 基于 FPGA 的实时视频图像边缘检测系统
 
-> 课程项目 · AWCloud C4MB 开发板 · Intel Cyclone IV E EP4CE6F17C8
+>  AWCloud C4MB 开发板 · Intel Cyclone IV E EP4CE6F17C8
 
 基于 FPGA 的实时视频图像边缘检测系统。系统由 OV5640 摄像头采集 1280×720 RGB565 视频，FPGA 内完成 8-bit 串并转换、灰度化、3×3 高斯滤波、阈值二值化和 Sobel 边缘检测；处理后的帧写入 SDRAM 乒乓缓存，再由 VGA 控制器输出 1280×720 的 RGB565 图像。
 
