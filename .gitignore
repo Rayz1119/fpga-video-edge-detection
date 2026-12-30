@@ -1,0 +1,28 @@
+# Quartus generated files and databases
+prj/db/
+prj/incremental_db/
+prj/greybox_tmp/
+prj/.qsys_edit/
+prj/qdb/
+prj/simulation/
+prj/output_files/*
+!prj/output_files/C4MB_test.sof
+
+# Quartus / ModelSim intermediate files
+*.qws
+*.qmsg
+*.rpt
+*.summary
+*.smsg
+*.done
+*.log
+*.bak
+*.v.bak
+
+# Python / editors / OS
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
